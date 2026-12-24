@@ -5,8 +5,8 @@
   --color-white: #fff;
   --color-light-gray: #f5f5f5;
   --color-charcoal: #333;
-  --color-accent: #7c9885;
-  --color-accent-dark: #5a7362;
+  --color-accent: #3f6b69;
+  --color-accent-dark: #2c504e;
   --color-border: #e0e0e0;
   --color-text-light: #666;
 
@@ -801,7 +801,7 @@ figure.about-image figcaption {
 .form-group textarea:focus {
   outline: none;
   border-color: var(--color-accent);
-  box-shadow: 0 0 0 3px rgba(124, 152, 133, 0.1);
+  box-shadow: 0 0 0 3px rgba(63, 107, 105, 0.15);
 }
 
 .form-group textarea {

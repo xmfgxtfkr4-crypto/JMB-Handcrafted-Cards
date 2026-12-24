@@ -8,17 +8,19 @@
       "name": "Merry Christmas Snowman Gift Card Holder Card",
       "image": "images/img_3839.jpeg",
       "description": "Warm wishes with a cheerful snowman! This Christmas card features a dapper die-cut snowman in a black top hat with a holly and red gem accent, a red scarf, and twig arms. He sits on a pink starry panel with red layered borders, and a “Merry Christmas” banner crosses the front. Inside, a snowman-patterned pocket holds a gift card, with the message “May your holiday season be filled with warmth and cheerful celebration.” Perfect for teachers, neighbors, and friends.",
-      "category": "holiday"
+      "category": "holiday",
+      "giftCardHolder": true
     },
     {
       "price": 20,
       "subcategory": "christmas",
       "featured": true,
       "inventory": 3,
-      "name": "Golden Candlelight Christmas Card | Platinum Series",
-      "image": "images/aa09182e-207c-4132-ba11-01dcb4445156.heic",
+      "name": "Golden Candlelight Christmas Card | Premium Collection",
+      "image": "images/aa09182e-207c-4132-ba11-01dcb4445156.jpg",
       "description": "Let the glow of the season light up your greetings! This Christmas card features three candles in a stained-glass style design, with every piece of amber, burnt orange, mustard, and cream cardstock individually paper-pieced by hand into concentric arcs. Shiny gold foil outlines each section and makes the flames sparkle against a deep navy background. A gold heat-embossed “Merry Christmas from our family to yours” sentiment finishes the front. It’s a rich, elegant card to send from your whole household.",
-      "category": "holiday"
+      "category": "holiday",
+      "premium": true
     },
     {
       "price": 4.35,
@@ -28,7 +30,8 @@
       "name": "Pink Christmas Trees Gift Card Holder Card",
       "image": "images/img_3837.jpeg",
       "description": "Deck the halls in pink! This Christmas card features a bright patterned panel of blush, coral, and raspberry trees, topped with a die-cut white tree framed by a pinwheel circle. The front reads “let’s decorate the season with happiness,” and inside, a matching pocket holds a gift card with the sentiment “I hope your days are filled with fun & laughter.” A sweet, modern way to send holiday cheer and a little something extra.",
-      "category": "holiday"
+      "category": "holiday",
+      "giftCardHolder": true
     },
     {
       "name": "Purple Daisies",
@@ -48,7 +51,8 @@
       "category": "congratulations",
       "subcategory": "",
       "featured": false,
-      "inventory": 1
+      "inventory": 1,
+      "giftCardHolder": true
     },
     {
       "price": 4.35,
@@ -196,7 +200,7 @@
       "featured": false,
       "inventory": 15,
       "name": "Woodland Rose Christmas",
-      "image": "images/764f15b1-f4f9-4e5e-bd49-6cd96cf5c447_1_201_a.heic",
+      "image": "images/764f15b1-f4f9-4e5e-bd49-6cd96cf5c447_1_201_a.jpg",
       "description": "A cozy, old-fashioned Christmas card filled with crimson and blush roses, holly, pine sprigs, pinecones, and clusters of red and white berries on a warm, weathered background. Finished with a gold foil “Merry Christmas” and a star-embossed side panel. Sentiment inside reads \"May the spirit of the season be with you throughout the New Year.\"",
       "category": "holiday"
     },
@@ -216,7 +220,7 @@
       "featured": true,
       "inventory": 15,
       "name": "Winter Rose Garden Christmas",
-      "image": "images/ef62c51a-f204-4973-bf9b-0035780512ba_1_201_a.heic",
+      "image": "images/ef62c51a-f204-4973-bf9b-0035780512ba_1_201_a.jpg",
       "description": "A lush Christmas card bursting with blush, crimson, and deep burgundy roses, a snowy white peony, and frosted berries on a soft sage background with a lacy snowflake. Finished with a gold foil “Merry Christmas,” gold accents, and a star-embossed side panel. Sentiment inside reads \"May the spirit of the season be with you throughout the New Year.\"",
       "category": "holiday"
     },
@@ -228,7 +232,7 @@
       "name": "Champagne Rose Christmas",
       "description": "A soft, elegant Christmas card with champagne and peach roses, white anemones, and rosy berries drifting across a blush background with delicate snowflakes. Finished with a gold foil “Merry Christmas” and a star-embossed side panel. Sentiment inside reads \"May the spirit of the season be with you throughout the New Year.\"",
       "category": "holiday",
-      "image": "images/b1bd4999-a7c8-4c99-aefb-ad22885f502e_1_201_a.heic"
+      "image": "images/b1bd4999-a7c8-4c99-aefb-ad22885f502e_1_201_a.jpg"
     },
     {
       "price": 3.5,
@@ -236,7 +240,7 @@
       "featured": true,
       "inventory": 8,
       "name": "Wise Men Still Seek Him Christmas",
-      "image": "images/551e1a0a-24ce-4d6d-909c-ea5ffba55a42.heic",
+      "image": "images/551e1a0a-24ce-4d6d-909c-ea5ffba55a42.jpg",
       "description": "A meaningful Christmas card showing the three kings riding golden camels beneath the Star of Bethlehem, set against a deep midnight sky scattered with gold stars. The words “Wise men still seek Him” sit beneath the journey, and the panel is mounted on rich red cardstock. Inside reads “Merry Christmas.”",
       "category": "holiday"
     },
@@ -246,7 +250,7 @@
       "featured": true,
       "inventory": 18,
       "name": "Christ is Born Christmas",
-      "image": "images/5186973a-02dc-4cab-9b97-14528fb9adc2.heic",
+      "image": "images/5186973a-02dc-4cab-9b97-14528fb9adc2.jpg",
       "description": "A simple, striking Christmas card with “Christ is Born” hand-lettered in bold black script with golden highlights, surrounded by graceful olive branches on a creamy background. Layered over black and evergreen cardstock for a crisp, classic finish. Inside reads “Merry Christmas.”",
       "category": "holiday"
     },
@@ -256,7 +260,7 @@
       "featured": true,
       "inventory": 9,
       "name": "Joy to the World Christmas",
-      "image": "images/823855c0-f8a8-46a5-a7c7-84b1c427d8be.heic",
+      "image": "images/823855c0-f8a8-46a5-a7c7-84b1c427d8be.jpg",
       "description": "A reverent Christmas card featuring a kneeling angel in a soft white gown with shimmering golden wings, bowed in prayer on a deep burgundy background. Beside her, the beloved hymn lyric “Joy to the world, the Lord is come, let earth receive her King!” is lettered in elegant white, all framed in warm golden cardstock. Inside reads “Merry Christmas.”",
       "category": "holiday"
     },

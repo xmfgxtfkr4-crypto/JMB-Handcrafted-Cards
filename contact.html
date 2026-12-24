@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact - JMB Handcrafted Cards</title>
-  <meta name="description" content="Get in touch with JMB Handcrafted Cards. We'd love to hear from you!">
+  <meta name="description" content="Get in touch with JMB Handcrafted Cards. I'd love to hear from you!">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -42,7 +42,7 @@
     <div class="container">
       <div class="section-header">
         <h1>Get in Touch</h1>
-        <p>We'd love to hear from you!</p>
+        <p>I'd love to hear from you!</p>
       </div>
 
       <div class="contact-content">
@@ -62,47 +62,43 @@
           </div>
           <div class="form-group">
             <label for="message">Message</label>
-            <textarea id="message" name="message" required placeholder="Tell us what's on your mind..."></textarea>
+            <textarea id="message" name="message" required placeholder="Tell me what's on your mind..."></textarea>
           </div>
           <button type="submit" class="btn btn-primary">Send Message</button>
         </form>
 
         <div class="contact-info">
-          <p>Prefer email? Reach us directly at:</p>
+          <p>Prefer email? Reach me directly at:</p>
           <p><a href="mailto:jmbhandcraftedcards@gmail.com">jmbhandcraftedcards@gmail.com</a></p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FAQ Section -->
-  <section class="section" style="background-color: var(--color-light-gray);">
+  <!-- Custom Orders Section -->
+  <section id="custom-orders" class="section" style="background-color: var(--color-light-gray);">
     <div class="container">
       <div class="section-header">
-        <h2>Frequently Asked Questions</h2>
+        <h2>Custom Orders</h2>
+        <p>I'd love to make a card just for you.</p>
       </div>
-      <div class="contact-content">
-        <div style="text-align: left;">
-          <h4>How long does shipping take?</h4>
-          <p style="color: var(--color-text-light); margin-bottom: var(--spacing-md);">
-            Orders typically ship within 1-2 business days and arrive within 3-5 business days.
-          </p>
-
-          <h4>Do you offer custom orders?</h4>
-          <p style="color: var(--color-text-light); margin-bottom: var(--spacing-md);">
-            Yes! We love creating custom cards. Contact us with your ideas and we'll work together to create something special.
-          </p>
-
-          <h4>What is your return policy?</h4>
-          <p style="color: var(--color-text-light); margin-bottom: var(--spacing-md);">
-            Due to the handmade nature of our products, we don't accept returns. However, if your order arrives damaged, please contact us immediately and we'll make it right.
-          </p>
-
-          <h4>Can I see a card before I buy?</h4>
-          <p style="color: var(--color-text-light);">
-            Each product page shows detailed photos of the card. If you need additional images or have questions about a specific card, feel free to reach out!
-          </p>
-        </div>
+      <div class="faq-list">
+        <p>I take custom orders, including:</p>
+        <ul class="custom-list">
+          <li><strong>Custom colors:</strong> over 200 ink and marker colors to match your color scheme</li>
+          <li><strong>Custom themes:</strong> for any occasion, hobby, or interest</li>
+          <li><strong>Custom languages:</strong> a sentiment in your family's language</li>
+        </ul>
+        <p>To request a custom card, send me a message using the form above. Please include:</p>
+        <ul class="custom-list">
+          <li>The occasion</li>
+          <li>Colors you'd like</li>
+          <li>Theme or design ideas</li>
+          <li>Language for the sentiment</li>
+          <li>How many cards you need</li>
+          <li>The date you need them by</li>
+        </ul>
+        <p>Have other questions? Check the <a href="faq.html">FAQ</a>.</p>
       </div>
     </div>
   </section>
@@ -119,22 +115,26 @@
           <h4>Quick Links</h4>
           <ul>
             <li><a href="shop.html">Shop</a></li>
-            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html#custom-orders">Custom Orders</a></li>
+            <li><a href="faq.html">FAQ</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
         <div class="footer-section">
           <h4>Categories</h4>
           <ul>
-            <li><a href="shop.html">Birthday</a></li>
-            <li><a href="shop.html">Holiday</a></li>
-            <li><a href="shop.html">Thank You</a></li>
+            <li><a href="shop.html?category=birthday">Birthday</a></li>
+            <li><a href="shop.html?category=holiday">Holiday</a></li>
+            <li><a href="shop.html?category=holiday&amp;sub=christmas">Christmas</a></li>
+            <li><a href="shop.html?category=thank-you">Thank You</a></li>
+            <li><a href="shop.html?collection=gift-card-holder">Gift Card Holder Cards</a></li>
+            <li><a href="shop.html?collection=premium">Premium Collection</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 JMB Handcrafted Cards. All rights reserved.</p>
-        <a href="/admin/" class="admin-link">Admin</a>
+        <p>&copy; <span class="current-year">2026</span> JMB Handcrafted Cards. All rights reserved.</p>
       </div>
     </div>
   </footer>

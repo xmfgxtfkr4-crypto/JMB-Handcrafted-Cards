@@ -49,4 +49,6 @@ collections:
                   - { label: "Hanukkah", value: "hanukkah" }
                   - { label: "New Year's", value: "new-years" }
               - { label: "Featured on Homepage", name: "featured", widget: "boolean", default: false }
+              - { label: "Gift Card Holder Card", name: "giftCardHolder", widget: "boolean", default: false, required: false }
+              - { label: "Premium Collection", name: "premium", widget: "boolean", default: false, required: false }
               - { label: "Inventory", name: "inventory", widget: "number", value_type: "int", min: 0, default: 1 }

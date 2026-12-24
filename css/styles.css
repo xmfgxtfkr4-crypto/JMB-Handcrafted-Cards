@@ -676,6 +676,56 @@ p {
   color: var(--color-text-light);
 }
 
+.about-image img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--border-radius);
+}
+
+figure.about-image {
+  flex-direction: column;
+  margin: 0;
+  aspect-ratio: auto;
+  background: none;
+}
+
+figure.about-image figcaption {
+  margin-top: var(--spacing-sm);
+  font-size: 0.9rem;
+  font-style: italic;
+  text-align: center;
+}
+
+.about-story {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.about-story h2 {
+  margin-bottom: var(--spacing-md);
+}
+
+.about-story p {
+  color: var(--color-text-light);
+  margin-bottom: var(--spacing-md);
+}
+
+.about-story h2:not(:first-child) {
+  margin-top: var(--spacing-xl);
+}
+
+.about-signature {
+  font-style: italic;
+  font-size: 1.25rem;
+}
+
+.about-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-lg);
+}
+
 /* ===== Contact Page ===== */
 .contact-content {
   max-width: 600px;

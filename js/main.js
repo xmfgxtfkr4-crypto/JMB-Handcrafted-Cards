@@ -246,7 +246,7 @@ function initContactForm() {
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: formData.toString()
       });
-      showToast('Thank you for your message! We\'ll get back to you soon.');
+      showToast('Thank you for your message! I\'ll get back to you soon.');
     } catch (error) {
       showToast('Something went wrong. Please try again.', 'error');
     }
@@ -288,7 +288,7 @@ function initNewsletterForm() {
       });
 
       if (res.ok) {
-        showToast('Thanks for subscribing! You\'ll hear from us soon.');
+        showToast('Thanks for subscribing! You\'ll hear from me soon.');
       } else {
         showToast('Something went wrong. Please try again.', 'error');
       }

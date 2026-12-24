@@ -8,7 +8,8 @@
       "name": "Merry Christmas Snowman Gift Card Holder Card",
       "image": "images/img_3839.jpeg",
       "description": "Warm wishes with a cheerful snowman! This Christmas card features a dapper die-cut snowman in a black top hat with a holly and red gem accent, a red scarf, and twig arms. He sits on a pink starry panel with red layered borders, and a “Merry Christmas” banner crosses the front. Inside, a snowman-patterned pocket holds a gift card, with the message “May your holiday season be filled with warmth and cheerful celebration.” Perfect for teachers, neighbors, and friends.",
-      "category": "holiday"
+      "category": "holiday",
+      "giftCardHolder": true
     },
     {
       "price": 20,
@@ -18,7 +19,8 @@
       "name": "Golden Candlelight Christmas Card | Platinum Series",
       "image": "images/aa09182e-207c-4132-ba11-01dcb4445156.jpg",
       "description": "Let the glow of the season light up your greetings! This Christmas card features three candles in a stained-glass style design, with every piece of amber, burnt orange, mustard, and cream cardstock individually paper-pieced by hand into concentric arcs. Shiny gold foil outlines each section and makes the flames sparkle against a deep navy background. A gold heat-embossed “Merry Christmas from our family to yours” sentiment finishes the front. It’s a rich, elegant card to send from your whole household.",
-      "category": "holiday"
+      "category": "holiday",
+      "premium": true
     },
     {
       "price": 4.35,
@@ -28,7 +30,8 @@
       "name": "Pink Christmas Trees Gift Card Holder Card",
       "image": "images/img_3837.jpeg",
       "description": "Deck the halls in pink! This Christmas card features a bright patterned panel of blush, coral, and raspberry trees, topped with a die-cut white tree framed by a pinwheel circle. The front reads “let’s decorate the season with happiness,” and inside, a matching pocket holds a gift card with the sentiment “I hope your days are filled with fun & laughter.” A sweet, modern way to send holiday cheer and a little something extra.",
-      "category": "holiday"
+      "category": "holiday",
+      "giftCardHolder": true
     },
     {
       "name": "Purple Daisies",
@@ -48,7 +51,8 @@
       "category": "congratulations",
       "subcategory": "",
       "featured": false,
-      "inventory": 1
+      "inventory": 1,
+      "giftCardHolder": true
     },
     {
       "price": 4.35,

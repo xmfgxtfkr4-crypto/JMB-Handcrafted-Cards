@@ -92,14 +92,17 @@ let currentCategory = 'all';
 let currentSubcategory = null;
 
 // Render all products on shop page
-function renderShopProducts(category = 'all', subcategory = null) {
+function renderShopProducts(category = 'all', subcategory = null, collection = null) {
   const container = document.getElementById('shop-products');
   if (!container) return;
 
   let filteredProducts;
   let categoryName = 'cards';
 
-  if (subcategory) {
+  if (collection) {
+    filteredProducts = getProductsByCollection(collection);
+    categoryName = formatCategoryName(collection);
+  } else if (subcategory) {
     filteredProducts = getProductsBySubcategory(subcategory);
     categoryName = formatCategoryName(subcategory);
   } else if (category && category !== 'all') {
@@ -127,6 +130,9 @@ function initCategoryFilter() {
   mainCategories.forEach(cat => {
     filterHTML += `<button class="filter-btn" data-category="${cat.id}">${cat.name}</button>`;
   });
+  collections.forEach(col => {
+    filterHTML += `<button class="filter-btn" data-collection="${col.id}">${col.name}</button>`;
+  });
   filterContainer.innerHTML = filterHTML;
 
   // Add click handlers for main categories
@@ -137,7 +143,8 @@ function initCategoryFilter() {
       filterBtns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
 
-      currentCategory = btn.dataset.category;
+      const collection = btn.dataset.collection || null;
+      currentCategory = collection ? 'all' : btn.dataset.category;
       currentSubcategory = null;
 
       // Show/hide subcategory filter for Holiday
@@ -151,9 +158,51 @@ function initCategoryFilter() {
       }
 
       // Filter products
-      renderShopProducts(currentCategory, null);
+      renderShopProducts(currentCategory, null, collection);
+      updateShopUrl(currentCategory, null, collection);
     });
   });
+
+  applyFilterFromUrl(filterContainer, subFilterContainer);
+}
+
+// Open the shop on a filtered view when the link asks for one,
+// e.g. shop.html?category=birthday, shop.html?category=holiday&sub=christmas,
+// or shop.html?collection=gift-card-holder
+function applyFilterFromUrl(filterContainer, subFilterContainer) {
+  const params = new URLSearchParams(window.location.search);
+  const collection = params.get('collection');
+  const category = params.get('category');
+  const sub = params.get('sub');
+
+  let btn = null;
+  if (collection) {
+    btn = filterContainer.querySelector(`[data-collection="${CSS.escape(collection)}"]`);
+  } else if (category) {
+    btn = filterContainer.querySelector(`[data-category="${CSS.escape(category)}"]`);
+  }
+  if (!btn) return;
+
+  btn.click();
+
+  if (category === 'holiday' && sub && subFilterContainer) {
+    const subBtn = subFilterContainer.querySelector(`[data-subcategory="${CSS.escape(sub)}"]`);
+    if (subBtn) subBtn.click();
+  }
+}
+
+// Keep the address bar in step with the chosen filter, so the view can be shared
+function updateShopUrl(category, subcategory, collection) {
+  if (!window.history || !window.history.replaceState) return;
+  const params = new URLSearchParams();
+  if (collection) {
+    params.set('collection', collection);
+  } else if (category && category !== 'all') {
+    params.set('category', category);
+    if (subcategory) params.set('sub', subcategory);
+  }
+  const query = params.toString();
+  window.history.replaceState(null, '', window.location.pathname + (query ? '?' + query : ''));
 }
 
 // Render subcategory filter for holidays
@@ -175,6 +224,7 @@ function renderSubcategoryFilter(container) {
       currentSubcategory = subcategory === 'all' ? null : subcategory;
 
       renderShopProducts('holiday', currentSubcategory);
+      updateShopUrl('holiday', currentSubcategory, null);
     });
   });
 }
@@ -250,8 +300,17 @@ function initNewsletterForm() {
   });
 }
 
+// Keep the footer copyright year current automatically
+function updateFooterYear() {
+  const year = new Date().getFullYear();
+  document.querySelectorAll('.current-year').forEach(el => {
+    el.textContent = year;
+  });
+}
+
 // Initialize all functionality
 document.addEventListener('DOMContentLoaded', async function() {
+  updateFooterYear();
   initMobileMenu();
   setActiveNavLink();
   initSmoothScroll();
@@ -261,8 +320,8 @@ document.addEventListener('DOMContentLoaded', async function() {
 
   // Page-specific initialization
   renderFeaturedProducts();
-  initCategoryFilter();
   renderShopProducts();
+  initCategoryFilter();
   initContactForm();
   initNewsletterForm();
 });

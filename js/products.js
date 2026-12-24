@@ -25,6 +25,12 @@ const holidaySubcategories = [
   { id: 'new-years', name: "New Year's" }
 ];
 
+// Special collections (a card can belong to a collection and a category)
+const collections = [
+  { id: 'gift-card-holder', name: 'Gift Card Holders', field: 'giftCardHolder' },
+  { id: 'premium', name: 'Premium Collection', field: 'premium' }
+];
+
 // Load products from JSON file
 async function loadProducts() {
   try {
@@ -68,6 +74,13 @@ function getProductsBySubcategory(subcategory) {
   return products.filter(p => p.subcategory === subcategory);
 }
 
+// Get products in a special collection
+function getProductsByCollection(collectionId) {
+  const collection = collections.find(c => c.id === collectionId);
+  if (!collection) return products;
+  return products.filter(p => p[collection.field]);
+}
+
 // Get product by ID
 function getProductById(id) {
   return products.find(p => p.id === parseInt(id));
@@ -80,6 +93,9 @@ function formatPrice(price) {
 
 // Format category name for display
 function formatCategoryName(category) {
+  const foundCollection = collections.find(c => c.id === category);
+  if (foundCollection) return foundCollection.name;
+
   const found = mainCategories.find(c => c.id === category);
   if (found) return found.name;
 

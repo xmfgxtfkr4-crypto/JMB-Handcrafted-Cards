@@ -727,6 +727,11 @@ figure.about-image figcaption {
 }
 
 /* ===== FAQ & Custom Orders ===== */
+/* Keep linked sections from hiding under the sticky header */
+#custom-orders {
+  scroll-margin-top: 150px;
+}
+
 .faq-list {
   max-width: 700px;
   margin: 0 auto;

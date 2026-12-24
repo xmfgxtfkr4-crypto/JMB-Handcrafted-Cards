@@ -726,6 +726,38 @@ figure.about-image figcaption {
   margin-top: var(--spacing-lg);
 }
 
+/* ===== FAQ & Custom Orders ===== */
+.faq-list {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.faq-list h2 {
+  font-size: 1.25rem;
+  margin-top: var(--spacing-lg);
+  margin-bottom: var(--spacing-xs);
+}
+
+.faq-list h2:first-child {
+  margin-top: 0;
+}
+
+.faq-list p {
+  color: var(--color-text-light);
+  margin-bottom: var(--spacing-md);
+}
+
+.custom-list {
+  list-style: disc;
+  padding-left: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  color: var(--color-text-light);
+}
+
+.custom-list li {
+  margin-bottom: var(--spacing-xs);
+}
+
 /* ===== Contact Page ===== */
 .contact-content {
   max-width: 600px;
